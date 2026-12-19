@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F6F2">
+  <title>Kóra Escapes | Private Villas, Yachts &amp; Coastal Retreats</title>
+  <meta name="description" content="Private architectural coastal villas, crewed motor yachts, and restorative retreats across Lagos Coastal, Zanzibar, Cape Town, Dubai, and the Amalfi Coast.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="./assets/kora-arch-portal.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="./assets/kora-horizon.webp" fetchpriority="high">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <a href="#hero" class="brand" aria-label="Kóra Escapes home">KÓRA ESCAPES</a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#hero">Portal</a>
+      <a href="#horizons">Horizons</a>
+      <a href="#stays">Residences &amp; Yachts</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="currency-switch" role="radiogroup" aria-label="Select currency">
+        <label class="curr-pill"><input type="radio" name="currency" value="NGN" checked><span>NGN ₦</span></label>
+        <label class="curr-pill"><input type="radio" name="currency" value="USD"><span>USD $</span></label>
+        <label class="curr-pill"><input type="radio" name="currency" value="GBP"><span>GBP £</span></label>
+      </div>
+
+      <button type="button" class="trips-btn" id="open-trips" aria-label="Open confirmed trips">
+        <span>My Trips</span>
+        <span class="trip-count tabular-val" data-trip-count>0</span>
+      </button>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#hero">Portal</a>
+      <a href="#horizons">Five Horizons</a>
+      <a href="#stays">Residences &amp; Yachts</a>
+    </nav>
+    <div class="mobile-curr-row" role="radiogroup" aria-label="Mobile currency selector">
+      <label class="curr-pill"><input type="radio" name="currency-mobile" value="NGN" checked><span>NGN ₦</span></label>
+      <label class="curr-pill"><input type="radio" name="currency-mobile" value="USD"><span>USD $</span></label>
+      <label class="curr-pill"><input type="radio" name="currency-mobile" value="GBP"><span>GBP £</span></label>
+    </div>
+  </div>
+
+  <main>
+    <!-- Section 1: 320vh Limestone Archway Portal Theater -->
+    <section class="portal-theater" id="hero" aria-label="Kóra Escapes coastal archway portal">
+      <div class="portal-sticky">
+        <div class="portal-media-wrap">
+          <img src="./assets/kora-horizon.webp" alt="Sunlit infinity pool overlooking turquoise water and anchored motor yacht" class="portal-horizon" id="portal-horizon">
+          <img src="./assets/kora-arch-portal.webp" alt="" class="portal-arch" id="portal-arch" aria-hidden="true">
+          <img src="./assets/kora-arch-full.webp" alt="Limestone archway opening onto infinity pool and yacht" class="portal-static-fallback">
+        </div>
+        <div class="portal-scrim" aria-hidden="true"></div>
+
+        <div class="portal-overlay">
+          <div class="shell portal-content">
+            <div class="portal-intro" id="portal-intro">
+              <h1>Private coasts across five horizons</h1>
+              <p>Architectural beachfront villas, crewed motor yachts, and restorative retreats curated from Lagos to the Amalfi Coast.</p>
+              <a href="#stays" class="btn-primary">Find your stay</a>
+            </div>
+
+            <div class="portal-chapter" id="portal-chapter" aria-live="polite" hidden>
+              <h2 id="portal-ch-title">Lagos Coastal</h2>
+              <p id="portal-ch-copy">Private Ilashe beachfront pavilions and golden-hour lagoon charters minutes from Victoria Island.</p>
+              <div class="portal-ch-meta">
+                <span id="portal-ch-rate" class="tabular-val">From ₦1,450,000 / night</span>
+                <button type="button" class="btn-primary" id="portal-ch-btn">Explore destination</button>
+              </div>
+              <div class="chapter-track" aria-hidden="true">
+                <div class="chapter-fill" id="portal-ch-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="portal-mobile-jumps shell">
+            <button type="button" class="jump-pill" data-dest-jump="lagos">Lagos</button>
+            <button type="button" class="jump-pill" data-dest-jump="zanzibar">Zanzibar</button>
+            <button type="button" class="jump-pill" data-dest-jump="capetown">Cape Town</button>
+            <button type="button" class="jump-pill" data-dest-jump="dubai">Dubai</button>
+            <button type="button" class="jump-pill" data-dest-jump="amalfi">Amalfi</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Five-Horizon Slider -->
+    <section class="horizons-section" id="horizons" aria-label="Five coastal horizons">
+      <div class="shell horizons-head">
+        <div>
+          <h2>Five coastal horizons</h2>
+          <p>Slide horizontally to preview transfer windows, starting nightly rates, and private residences in each region.</p>
+        </div>
+        <div class="horizons-controls">
+          <span class="horizons-counter tabular-val" id="horizons-counter">01 / 05</span>
+          <button type="button" class="pill-btn" id="horizons-prev" aria-label="Previous horizon">Prev</button>
+          <button type="button" class="pill-btn" id="horizons-next" aria-label="Next horizon">Next</button>
+        </div>
+      </div>
+
+      <div class="horizons-viewport" id="horizons-viewport">
+        <div class="horizons-track" id="horizons-track"></div>
+      </div>
+
+      <div class="shell horizons-foot">
+        <span class="horizons-hint">Drag sideways or select a region to filter live availability</span>
+        <div class="horizons-progress" id="horizons-progress" role="progressbar" aria-label="Horizons progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="horizons-thumb" id="horizons-thumb"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Booking Toolbar & 12-Property Catalog -->
+    <section class="stays-section" id="stays" aria-label="Luxury villas, yachts, and retreats booking catalog">
+      <div class="shell">
+        <div class="stays-head">
+          <div>
+            <h2>Residences, yachts, and retreats</h2>
+            <p id="stays-summary" class="tabular-val">12 stays available · 4 nights selected</p>
+          </div>
+        </div>
+
+        <div class="booking-bar">
+          <label class="book-field">
+            <span>Check-in</span>
+            <input type="date" id="checkin-date">
+          </label>
+          <label class="book-field">
+            <span>Check-out</span>
+            <input type="date" id="checkout-date">
+          </label>
+          <div class="book-field">
+            <span>Nights</span>
+            <strong id="nights-display" class="book-static tabular-val">4 nights</strong>
+          </div>
+          <div class="book-field">
+            <span>Guests</span>
+            <div class="guest-stepper">
+              <button type="button" id="guest-dec" aria-label="Decrease guests">−</button>
+              <strong id="guest-count" class="tabular-val">4</strong>
+              <button type="button" id="guest-inc" aria-label="Increase guests">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="seg-group" role="radiogroup" aria-label="Filter by destination">
+            <label class="seg-tab"><input type="radio" name="dest-filter" value="all" checked><span>All destinations</span></label>
+            <label class="seg-tab"><input type="radio" name="dest-filter" value="lagos"><span>Lagos</span></label>
+            <label class="seg-tab"><input type="radio" name="dest-filter" value="zanzibar"><span>Zanzibar</span></label>
+            <label class="seg-tab"><input type="radio" name="dest-filter" value="capetown"><span>Cape Town</span></label>
+            <label class="seg-tab"><input type="radio" name="dest-filter" value="dubai"><span>Dubai</span></label>
+            <label class="seg-tab"><input type="radio" name="dest-filter" value="amalfi"><span>Amalfi</span></label>
+          </div>
+
+          <div class="seg-group" role="radiogroup" aria-label="Filter by stay type">
+            <label class="seg-tab"><input type="radio" name="type-filter" value="all" checked><span>All stays</span></label>
+            <label class="seg-tab"><input type="radio" name="type-filter" value="villa"><span>Coastal Villas</span></label>
+            <label class="seg-tab"><input type="radio" name="type-filter" value="yacht"><span>Motor Yachts</span></label>
+            <label class="seg-tab"><input type="radio" name="type-filter" value="retreat"><span>Retreats</span></label>
+          </div>
+        </div>
+
+        <div class="stays-grid" id="stays-grid"></div>
+
+        <div class="empty-state" id="stays-empty" hidden>
+          <h3>No stays match those filters</h3>
+          <p>Try reducing guest count or selecting all destinations.</p>
+          <button type="button" class="btn-primary" id="reset-stays-btn">Show all stays</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">KÓRA ESCAPES</p>
+          <p class="footer-copy">Private architectural hospitality uniting West Africa, the Indian Ocean, and the Mediterranean with direct concierge transfers.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Concierge desks</h3>
+          <p>Victoria Island Boat Club, Lagos</p>
+          <p>Kendwa Ridge, Zanzibar · Via Laurito, Positano</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Seasonal dispatches</h3>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" placeholder="you@domain.com" required>
+            <button type="submit" class="btn-light">Join</button>
+          </form>
+          <p class="form-msg" id="newsletter-status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <p class="giant-wordmark" id="giant-wordmark" aria-hidden="true">KÓRA ESCAPES</p>
+    </div>
+  </footer>
+
+  <!-- Stay Dossier & Reservation Drawer -->
+  <aside class="drawer" id="dossier-drawer" aria-label="Stay details and reservation" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 id="dos-title">Stay Dossier</h2>
+      <button type="button" class="close-btn" id="close-dossier" aria-label="Close stay dossier">Close</button>
+    </div>
+
+    <div class="drawer-body">
+      <figure class="dos-media">
+        <img id="dos-img" src="./assets/stay-01.webp" alt="">
+      </figure>
+      <p class="dos-location" id="dos-location"></p>
+      <p class="dos-desc" id="dos-desc"></p>
+
+      <dl class="dos-specs">
+        <div><dt>Capacity</dt><dd id="dos-capacity" class="tabular-val"></dd></div>
+        <div><dt>Access</dt><dd id="dos-access"></dd></div>
+        <div><dt>Included</dt><dd id="dos-included"></dd></div>
+      </dl>
+
+      <div class="dos-quote">
+        <dl class="totals-list tabular-val">
+          <div><dt id="dos-nightly-label">Rate x 4 nights</dt><dd id="dos-base-cost">₦0</dd></div>
+          <div><dt>Concierge &amp; transfer</dt><dd id="dos-fee-cost">₦0</dd></div>
+          <div><dt>Hospitality levy (8%)</dt><dd id="dos-tax-cost">₦0</dd></div>
+          <div class="total-line"><dt>Total reservation quote</dt><dd id="dos-total-cost">₦0</dd></div>
+        </dl>
+      </div>
+
+      <form class="reserve-form" id="reserve-form" novalidate>
+        <input type="text" id="res-name" placeholder="Lead guest full name" required>
+        <input type="email" id="res-email" placeholder="Email for confirmation" required>
+        <button type="submit" class="btn-primary full-width">Confirm reservation</button>
+      </form>
+      <p class="res-msg" id="res-status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <!-- My Trips Drawer -->
+  <aside class="drawer" id="trips-drawer" aria-label="Confirmed trips" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>My Trips</h2>
+      <button type="button" class="close-btn" id="close-trips" aria-label="Close my trips">Close</button>
+    </div>
+    <div class="drawer-body" id="trips-list"></div>
+  </aside>
+
+  <div class="drawer-scrim" id="drawer-scrim" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
